@@ -11,7 +11,7 @@
 
   outputs = { self }: {
     homeManagerModules.default = {
-      home.file.".config/${config.browserStartpage.browserName}/startpage" = {
+      home.file.".config/${config.browserStartpage.browserName}/startpage/" = {
         source = ./src;
         recursive = true;
       };

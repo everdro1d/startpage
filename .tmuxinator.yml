@@ -1,0 +1,9 @@
+name: startpage
+root: /home/everdro1d/project/startpage
+#pre_window: nix develop
+startup_window: editor
+windows:
+  - editor:
+      - nvim .
+  - term:
+  - git-lg: lazygit

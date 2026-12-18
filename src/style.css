@@ -6,8 +6,11 @@
 
   --color-text: #FAFAFA;
   --color-link: #7CB4FA;
+  --color-link-hover: #9F80F9;
   --color-hint: #6BABFA;
+  --color-hint-hover: #A78BFA;
   --color-disabled: #446EA3;
+  --color-hint-matched: #F59E0B;
 }
 
 body {
@@ -33,6 +36,14 @@ ul > li > a {
   margin-left: 6px;
   font-size: 16px;
   text-decoration: none;
+}
+
+ul > li > a:hover {
+  color: var(--color-link-hover);
+}
+
+ul > li > a:hover span {
+  color: var(--color-hint-hover);
 }
 
 #title-search-div {
@@ -74,13 +85,16 @@ ul > li > a {
 }
 
 .disabled {
-  color: var(--color-disabled);
   pointer-events: none;
-  opacity: 0.5;
+  opacity: 0.25;
 }
 
 .hint {
   color: var(--color-hint);
   font-weight: bold;
   text-decoration: underline;
+}
+
+.hint.matched {
+  color: var(--color-hint-matched);
 }
