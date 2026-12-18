@@ -3,9 +3,15 @@
   --h2-font-size: 18pt;
 
   --standard-gap: 8px;
+
+  --color-text: #FAFAFA;
+  --color-link: #7CB4FA;
+  --color-hint: #6BABFA;
+  --color-disabled: #446EA3;
 }
 
 body {
+  color: var(--color-text);
   font-family: monospace;
   font-size: 16px;
   margin: var(--standard-gap) calc(var(--standard-gap) * 4);
@@ -19,16 +25,20 @@ ul {
 
 ul > li {
   font-size: 14px;
+  margin-bottom: 6px;
 }
 
 ul > li > a {
+  color: var(--color-link);
   margin-left: 6px;
   font-size: 16px;
+  text-decoration: none;
 }
 
 #title-search-div {
   display: flex;
   flex-direction: row;
+  flex-grow: initial;
 
   justify-content: space-between;
   gap: var(--standard-gap);
@@ -39,10 +49,14 @@ ul > li > a {
 }
 
 #title-search-div > input {
-  width: 80%;
+  width: 75%;
   align-self: center;
-  font-size: var(--h2-font-size);
   font-family: monospace;
+  background-color: #1A1B21;
+  padding: 0.5rem 0.75rem;
+  border: solid;
+  border-radius: 8px;
+  border-width: 2px;
 }
 
 #content {
@@ -60,6 +74,13 @@ ul > li > a {
 }
 
 .disabled {
+  color: var(--color-disabled);
   pointer-events: none;
   opacity: 0.5;
+}
+
+.hint {
+  color: var(--color-hint);
+  font-weight: bold;
+  text-decoration: underline;
 }
