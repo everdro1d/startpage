@@ -65,9 +65,7 @@ document.addEventListener("keydown", (event) => {
     );
 
     if (exactMatch) {
-        updateVisualState();
         window.open(exactMatch.href, "_blank");
-        return;
     }
 
     if (buffer.length >= 2) {
