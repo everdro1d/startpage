@@ -66,7 +66,7 @@ document.addEventListener("keydown", (event) => {
 
     if (exactMatch) {
         updateVisualState();
-        window.location.href = exactMatch.href;
+        window.open(exactMatch.href, "_blank");
         return;
     }
 
